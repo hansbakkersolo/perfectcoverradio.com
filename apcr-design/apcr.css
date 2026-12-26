@@ -170,6 +170,10 @@
   --apcr-kibble-y: 79.7%;
   --apcr-kibble-size: 5.2%;
   --apcr-studio-image: url("assets/backgrounds/desktop.jpg");
+  --apcr-maneki: url("assets/maneki/desktop.gif") 0 0 / 100% 100%;
+  --apcr-maneki-box: 74.074% auto auto 58.482%;
+  --apcr-maneki-width: 4.836%;
+  --apcr-maneki-ratio: 65 / 65;
   --apcr-lift: 0px;
   position: relative;
   width: 100%;
@@ -199,6 +203,10 @@
     --apcr-kibble-y: 80%;
     --apcr-kibble-size: 12%;
     --apcr-studio-image: url("assets/backgrounds/tablet.jpg");
+    --apcr-maneki: url("assets/maneki/tablet.gif") 0 0 / 100% 100%;
+    --apcr-maneki-box: 78.038% auto auto 55.787%;
+    --apcr-maneki-width: 8.565%;
+    --apcr-maneki-ratio: 74 / 80;
   }
 }
 @media (max-aspect-ratio: 47 / 100) {
@@ -208,6 +216,10 @@
     --apcr-kibble-y: 81%;
     --apcr-kibble-size: 14%;
     --apcr-studio-image: url("assets/backgrounds/mobile.jpg");
+    --apcr-maneki: url("assets/maneki/mobile.gif") 0 0 / 100% 100%;
+    --apcr-maneki-box: 78.243% auto auto 60.889%;
+    --apcr-maneki-width: 12.978%;
+    --apcr-maneki-ratio: 146 / 156;
   }
 }
 
@@ -238,6 +250,16 @@
   100% { opacity: 0; transform: rotate(360deg) scale(1); }
 }
 
+/* Maneki Neko waves: a small GIF laid exactly over the arm in the still picture. */
+.apcr-studio::before {
+  content: "";
+  position: absolute;
+  inset: var(--apcr-maneki-box);
+  width: var(--apcr-maneki-width);
+  aspect-ratio: var(--apcr-maneki-ratio);
+  background: var(--apcr-maneki);
+}
+
 .apcr-corner { position: absolute; z-index: 3; }
 .apcr-corner--settings { top: 12px; left: 12px; }
 .apcr-corner--menu { top: 12px; right: 12px; }
@@ -254,5 +276,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .apcr-kibble__piece { animation: none; }
+  .apcr-studio::before { display: none; }
   .apcr-kibble.is-celebrating .apcr-kibble__ring { animation: none; opacity: 1; }
 }
