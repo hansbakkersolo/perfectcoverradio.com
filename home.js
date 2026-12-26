@@ -1,3 +1,7 @@
+import { animateStudio } from './apcr-design/studio.js';
+
+animateStudio(document.querySelector('.apcr-studio__motion'));
+
 // Opens and closes the panels behind the buttons.
 const byId = (id) => document.getElementById(id);
 
