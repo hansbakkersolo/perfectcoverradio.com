@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Cat-ear headphones favicon</title>
+  <desc id="desc">A simplified, bold purple and pink outline of cat ears and headphones on a transparent background.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer cat-ear silhouette and headband -->
+    <path d="M104 218 C88 174 91 96 119 58 C144 24 198 65 256 122 C314 65 368 24 393 58 C421 96 424 174 408 218"
+          stroke="#9630A8" stroke-width="22"/>
+    <!-- Inner ear accents -->
+    <path d="M133 184 C127 139 137 103 151 87 C174 99 199 119 221 143"
+          stroke="#E51B91" stroke-width="18"/>
+    <path d="M379 184 C385 139 375 103 361 87 C338 99 313 119 291 143"
+          stroke="#E51B91" stroke-width="18"/>
+    <!-- Headband -->
+    <path d="M111 230 C139 144 190 116 256 116 C322 116 373 144 401 230"
+          stroke="#D51B9A" stroke-width="22"/>
+    <!-- Left and right earcups -->
+    <path d="M125 222 C95 223 78 244 78 278 L78 349 C78 384 96 405 128 405 C151 405 166 390 166 365 L166 262 C166 238 151 222 125 222 Z"
+          stroke="#9630A8" stroke-width="22"/>
+    <path d="M387 222 C417 223 434 244 434 278 L434 349 C434 384 416 405 384 405 C361 405 346 390 346 365 L346 262 C346 238 361 222 387 222 Z"
+          stroke="#9630A8" stroke-width="22"/>
+    <!-- One bold accent stripe on each cup -->
+    <path d="M111 250 L111 374" stroke="#E51B91" stroke-width="17"/>
+    <path d="M401 250 L401 374" stroke="#E51B91" stroke-width="17"/>
+  </g>
+</svg>

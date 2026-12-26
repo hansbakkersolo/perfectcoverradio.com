@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="586" height="330" viewBox="0 0 586 330">
+  <title>CK currency symbol with five musical staff lines</title>
+
+  <!-- Five horizontal staff lines -->
+  <g fill="none" stroke="#000000" stroke-width="3.2">
+    <path d="M0 117 H586"/>
+    <path d="M0 157 H586"/>
+    <path d="M0 197 H586"/>
+    <path d="M0 237 H586"/>
+    <path d="M0 277 H586"/>
+  </g>
+
+  <!-- C: outlined as a closed vector path -->
+  <path fill="#000000" d="
+    M276 147
+    L207 163
+    C196 139 179 127 158 127
+    C123 127 101 155 101 198
+    C101 242 122 267 158 267
+    C181 267 199 250 209 220
+    L277 237
+    C260 294 219 326 159 326
+    C83 326 36 276 36 198
+    C36 121 84 69 160 69
+    C218 69 260 98 276 147 Z"/>
+
+  <!-- K: closed vector path -->
+  <path fill="#000000" d="
+    M294 72
+    H373
+    V164
+    L453 72
+    H555
+    L465 166
+    L560 322
+    H463
+    L413 221
+    L373 263
+    V322
+    H294 Z"/>
+</svg>
