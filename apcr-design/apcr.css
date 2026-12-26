@@ -269,10 +269,9 @@
   object-fit: fill;
   opacity: 0;
   pointer-events: none;
-  transition: opacity .6s;
 }
-.apcr-studio__motion.is-playing { opacity: 1; }
-@media (max-aspect-ratio: 163 / 200) { .apcr-studio__motion { display: none; } }
+/* Only fades in: a video of the previous picture must go at once. */
+.apcr-studio__motion.is-playing { opacity: 1; transition: opacity .6s; }
 
 .apcr-corner { position: absolute; z-index: 3; }
 .apcr-corner--settings { top: 12px; left: 12px; }
