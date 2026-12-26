@@ -23,22 +23,7 @@
     <button class="apcr-corner apcr-corner--menu apcr-icon-button" type="button" data-panel="menu" aria-label="Menu">☰</button>
     <button class="apcr-corner apcr-corner--chat apcr-icon-button" type="button" data-panel="chat" aria-label="Chat">💬</button>
 
-    <section class="apcr-corner apcr-corner--player apcr-glass apcr-glass--compact apcr-player" aria-label="Live player">
-      <div class="apcr-player__row">
-        <button id="toggle" class="play" type="button" aria-label="Play" disabled><span aria-hidden="true"></span></button>
-        <p id="title" class="apcr-player__title">Loading the station…</p>
-        <button class="apcr-badge info" type="button" data-panel="info" aria-label="AI audio, about this track">AI</button>
-        <span id="eq" class="apcr-eq is-still" aria-hidden="true"><i></i><i></i><i></i></span>
-      </div>
-      <div class="apcr-player__row apcr-player__time">
-        <span id="elapsed">0:00</span>
-        <progress id="progress" max="1" value="0" aria-label="Track progress"></progress>
-        <span id="duration">0:00</span>
-        <time id="clock"></time>
-      </div>
-      <p id="message" class="message" role="status"></p>
-    </section>
-    <audio id="audio" preload="none"></audio>
+    <a class="apcr-corner apcr-corner--player apcr-button listen" href="https://arfm.perfectcoverradio.com/">▶ Listen live on ARFM</a>
   </main>
 
   <dialog id="menu" class="apcr-glass apcr-glass--reading panel panel--menu" aria-labelledby="menu-title">
@@ -57,7 +42,7 @@
   </dialog>
   <dialog id="settings" class="apcr-glass apcr-glass--reading panel" aria-labelledby="settings-title">
     <h2 id="settings-title">Settings</h2>
-    <label class="volume">Volume <input id="volume" type="range" min="0" max="1" step="0.05" value="1"></label>
+    <p>There are no settings yet.</p>
     <form method="dialog"><button class="apcr-button">Close</button></form>
   </dialog>
   <dialog id="chat" class="apcr-glass apcr-glass--reading panel" aria-labelledby="chat-title">
@@ -68,12 +53,6 @@
   <dialog id="donate" class="apcr-glass apcr-glass--reading panel" aria-labelledby="donate-title">
     <h2 id="donate-title">Cat Kibble</h2>
     <p>Donations are not open yet. Listening is free.</p>
-    <form method="dialog"><button class="apcr-button">Close</button></form>
-  </dialog>
-  <dialog id="info" class="apcr-glass apcr-glass--reading panel" aria-labelledby="info-title">
-    <h2 id="info-title">About this track</h2>
-    <p id="info-track"></p>
-    <p>This station plays AI audio: ten APCR promo tracks “Check The Apuckr” by Hans. All rights reserved.</p>
     <form method="dialog"><button class="apcr-button">Close</button></form>
   </dialog>
   <script type="module" src="home.js"></script>
